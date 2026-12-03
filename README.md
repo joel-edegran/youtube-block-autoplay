@@ -5,5 +5,5 @@ Lightweight Violentmonkey userscript that pauses automatic video playback on You
 ## Installation
 
 1. Install a userscript manager such as Violentmonkey.
-2. Create a new script and paste the contents of `youtube-block-autoplay.user.js`.
-3. Save and enable the script.
+2. Open the raw script URL: `https://raw.githubusercontent.com/joel-edegran/youtube-block-autoplay/main/youtube-block-autoplay.user.js`
+3. Confirm installation in your userscript manager and enable the script.
