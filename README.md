@@ -1,6 +1,6 @@
 # YouTube - Block Autoplay
 
-Lightweight Violentmonkey userscript that pauses automatic video playback on YouTube watch pages and SPA navigations until a manual play action occurs.
+Lightweight Violentmonkey userscript that pauses automatic video playback across YouTube (watch pages, channel trailers, video previews, miniplayers, and SPA navigations) until a manual play action occurs.
 
 ## Installation
 
